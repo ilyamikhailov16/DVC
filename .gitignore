@@ -1,2 +1,5 @@
 /models
 /data
+/metrics
+/src/__pycache__
+metrics.json

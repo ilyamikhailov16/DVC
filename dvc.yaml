@@ -3,8 +3,6 @@ stages:
     cmd: python src/download.py
     deps:
     - src/download.py
-    params:
-    - data.url
     outs:
     - data/raw/data.csv
   preprocess:
@@ -13,7 +11,10 @@ stages:
     - data/raw/data.csv
     - src/preprocess.py
     outs:
-    - data/processed/train.csv
+    - data/processed/X_test.csv
+    - data/processed/X_train.csv
+    - data/processed/y_test.csv
+    - data/processed/y_train.csv
   train:
     cmd: python src/train.py
     deps:
